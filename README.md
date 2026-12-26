@@ -1,3 +1,5 @@
+> Originally built by [Vamsi Krishna Dasari](https://github.com/dasarivamsikrishna07). Copied here with the author's permission.
+
 # 🧑‍💼 RAGOps Lab — From AI Failure to Production-Ready AI
 
 > **FICTIONAL TRAINING EXAMPLE — Nimbus Technologies and its HR policies are fictional. This is not real HR, legal or payroll guidance.**
